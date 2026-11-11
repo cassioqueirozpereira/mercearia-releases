@@ -1,0 +1,12 @@
+{
+  "clientes": {
+    "MC-DF81-3F44": {
+      "nome": "Cliente PDV",
+      "pago_ate": "2026-12"
+    },
+    "MC-4809-6BEA": {
+      "nome": "Computador de Desenvolvimento",
+      "pago_ate": "2026-12"
+    }
+  }
+}
